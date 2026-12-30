@@ -1,0 +1,15 @@
+export const technologies = [
+  "React",
+  "TypeScript",
+  "Python",
+  "Java",
+  "SQL",
+  "Power BI",
+  "FastAPI",
+  "LangChain",
+  "LangGraph",
+  "LLMs",
+  "RAG",
+  "REST APIs",
+  "Cloud Technologies",
+];

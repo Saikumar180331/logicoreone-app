@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg" />
+  <link rel="canonical" href="https://www.logicoreone.com/" />
+
+  <title>LogicoreOne | AI, Intelligent Automation &amp; Modern Software</title>
+  <meta name="description"
+    content="LogicoreOne builds practical Artificial Intelligence, Generative AI, AI Agents, RAG, intelligent automation, data analytics, and modern software solutions for businesses." />
+  <meta name="theme-color" content="#07111F" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="LogicoreOne" />
+  <meta property="og:url" content="https://www.logicoreone.com/" />
+  <meta property="og:title" content="LogicoreOne | AI, Intelligent Automation &amp; Modern Software" />
+  <meta property="og:description"
+    content="Transforming businesses with Artificial Intelligence, Generative AI, AI Agents, RAG, data analytics, and scalable software engineering." />
+  <meta property="og:image" content="https://www.logicoreone.com/images/home-bg.jpg" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="LogicoreOne | AI, Intelligent Automation &amp; Modern Software" />
+  <meta name="twitter:description"
+    content="Transforming businesses with Artificial Intelligence, Generative AI, AI Agents, RAG, data analytics, and scalable software engineering." />
+  <meta name="twitter:image" content="https://www.logicoreone.com/images/home-bg.jpg" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "LogicoreOne",
+      "url": "https://www.logicoreone.com",
+      "email": "contact@logicoreone.com",
+      "logo": "https://www.logicoreone.com/favicon.svg",
+      "description": "LogicoreOne is an AI technology company specializing in Generative AI, AI Agents, RAG, intelligent automation, machine learning, data analytics, and modern software engineering.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "21495 Ridgetop Circle, Suite 104",
+        "addressLocality": "Sterling",
+        "addressRegion": "VA",
+        "postalCode": "20166",
+        "addressCountry": "US"
+      }
+    }
+  </script>
+</head>
+
+<body>
+  <div id="root"></div>
+  <script>
+    // Restore SPA route redirected from 404.html on GitHub Pages
+    (function (l) {
+      if (l.search[1] === "/") {
+        var decoded = l.search
+          .slice(1)
+          .split("&")
+          .map(function (s) { return s.replace(/~and~/g, "&"); })
+          .join("?");
+        window.history.replaceState(
+          null,
+          null,
+          l.pathname.slice(0, -1) + decoded + l.hash
+        );
+      }
+    })(window.location);
+  </script>
+  <script type="module" src="/src/main.tsx"></script>
+</body>
+
+</html>
